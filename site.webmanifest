@@ -1,0 +1,22 @@
+{
+  "name": "Tynestack",
+  "short_name": "Tynestack",
+  "description": "Tynestack designs, builds and hosts modern, high-performance websites on its own stack.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#050616",
+  "theme_color": "#050616",
+  "icons": [
+    {
+      "src": "/assets/img/icons/favicon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/img/icons/favicon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

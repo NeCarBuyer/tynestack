@@ -1,0 +1,108 @@
+/* Base reset & brand tokens */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "SF Pro Text",
+    "Inter", sans-serif;
+  background: radial-gradient(circle at top right, #ff2fbf 0, #050616 45%, #020308 100%);
+  color: #ffffff;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Brand colours */
+:root {
+  --ts-pink: #ff2fbf;
+  --ts-pink-soft: #ff5fd0;
+  --ts-bg-deep: #050616;
+  --ts-bg-elevated: #0b1020;
+  --ts-text-main: #ffffff;
+  --ts-text-muted: #c0c4d4;
+  --ts-accent-blue: #24d4ff;
+  --ts-border-subtle: rgba(255, 255, 255, 0.08);
+  --ts-radius-lg: 16px;
+  --ts-radius-md: 10px;
+  --ts-shadow-soft: 0 22px 45px rgba(0, 0, 0, 0.65);
+}
+
+/* Typography */
+
+h1, h2, h3, h4 {
+  font-weight: 650;
+  letter-spacing: -0.03em;
+}
+
+p {
+  color: var(--ts-text-muted);
+  line-height: 1.6;
+  font-size: 0.98rem;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--ts-pink-soft);
+}
+
+/* Utility */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.8rem 1.6rem;
+  border-radius: 999px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+.btn-primary {
+  background: var(--ts-pink);
+  color: #fff;
+  box-shadow: 0 14px 30px rgba(255, 47, 191, 0.45);
+}
+
+.btn-secondary {
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--ts-text-main);
+  border: 1px solid var(--ts-border-subtle);
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.25rem 0.8rem;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--ts-text-muted);
+}
+.btn-primary {
+  background: linear-gradient(90deg, #ff2bc0, #ff4dd2);
+  color: #fff;
+  padding: 0.8rem 1.6rem;
+  border-radius: 40px;
+  font-weight: 600;
+  display: inline-block;
+  transition: opacity 0.2s ease;
+}
+.btn-primary:hover {
+  opacity: 0.85;
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "name": "MyEVReport",
+    "type": "EV battery health reports",
+    "summary": "Clean, conversion-focused layout with a simple three-step process and online booking.",
+    "outcomes": [
+      "Built clear trust quickly",
+      "Optimised for mobile bookings"
+    ],
+    "url": "https://myevreport.com"
+  },
+  {
+    "name": "Truefell",
+    "type": "Outdoor clothing brand",
+    "summary": "Brand-led homepage that balances story, product and navigation to shop.",
+    "outcomes": [
+      "Stronger brand presence",
+      "Clear path into the range"
+    ],
+    "url": "https://truefell.com"
+  },
+  {
+    "name": "NE CarBuyer",
+    "type": "Local car buyer",
+    "summary": "Single funnel from hero to quote form, designed for quick, low-friction enquiries.",
+    "outcomes": [
+      "Fast quote journey",
+      "Local trust messaging"
+    ],
+    "url": "https://necarbuyer.co.uk"
+  }
+]
